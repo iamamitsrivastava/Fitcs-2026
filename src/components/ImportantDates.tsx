@@ -47,36 +47,36 @@ const ImportantDates = () => {
   const dates = [
     {
       title: "COMMENCEMENT & DEADLINE FOR ABSTRACT SUBMISSION",
-      dateString: "30 OCTOBER 2026",
-      date: createDateObject("2026-10-30"),
+      dateString: "20 NOVEMBER 2026",
+      date: createDateObject("2026-11-20"),
       icon: Send,
       isConference: false,
     },
     {
       title: "NOTIFICATION OF ABSTRACT ACCEPTANCE",
-      dateString: "06 NOVEMBER 2026",
-      date: createDateObject("2026-11-06"),
+      dateString: "25 NOVEMBER 2026",
+      date: createDateObject("2026-11-25"),
       icon: AlertCircle,
       isConference: false,
     },
     {
       title: "FULL LENGTH PAPER SUBMISSION",
-      dateString: "04 JANUARY 2027",
-      date: createDateObject("2027-01-04"),
+      dateString: "11 JANUARY 2027",
+      date: createDateObject("2027-01-11"),
       icon: FileText,
       isConference: false,
     },
     {
       title: "ACCEPTANCE NOTIFICATION",
-      dateString: "20 JANUARY 2027",
-      date: createDateObject("2027-01-20"),
+      dateString: "15 JANUARY 2027",
+      date: createDateObject("2027-01-15"),
       icon: CheckCircle,
       isConference: false,
     },
     {
       title: "CONFERENCE REGISTRATION",
-      dateString: "28 JANUARY 2027",
-      date: createDateObject("2027-01-28"),
+      dateString: "20 JANUARY 2027",
+      date: createDateObject("2027-01-20"),
       icon: Clock,
       isConference: false,
     },
@@ -155,39 +155,35 @@ const ImportantDates = () => {
                 key={index}
                 variants={itemVariants}
                 whileHover={{ scale: 1.015 }}
-                className={`relative rounded-2xl md:rounded-full p-3.5 sm:p-4 border transition-all duration-300 ${
-                  isConf
-                    ? "bg-gradient-to-r from-[#FFD700] via-[#FFC107] to-[#FFD700] border-2 border-[#FFD700] text-black shadow-[0_0_35px_rgba(255,215,0,0.35)]"
-                    : "bg-gradient-to-r from-[#0d162b] via-[#121c33] to-[#0d162b] border border-[#facc15]/25 hover:border-[#facc15]/70 text-white shadow-[0_0_20px_rgba(0,0,0,0.4)] hover:shadow-[0_0_25px_rgba(250,204,21,0.15)]"
-                }`}
+                className={`relative rounded-2xl md:rounded-full p-3.5 sm:p-4 border transition-all duration-300 ${isConf
+                  ? "bg-gradient-to-r from-[#FFD700] via-[#FFC107] to-[#FFD700] border-2 border-[#FFD700] text-black shadow-[0_0_35px_rgba(255,215,0,0.35)]"
+                  : "bg-gradient-to-r from-[#0d162b] via-[#121c33] to-[#0d162b] border border-[#facc15]/25 hover:border-[#facc15]/70 text-white shadow-[0_0_20px_rgba(0,0,0,0.4)] hover:shadow-[0_0_25px_rgba(250,204,21,0.15)]"
+                  }`}
               >
                 <div className="flex flex-col sm:flex-row items-center justify-between gap-3 sm:gap-4 px-2 sm:px-4">
                   {/* Left: Round Calendar Icon + Date Details */}
                   <div className="flex items-center gap-3.5 sm:gap-4 w-full sm:w-auto">
                     <div
-                      className={`w-12 h-12 rounded-full flex items-center justify-center flex-shrink-0 shadow-md transition-transform duration-300 ${
-                        isConf
-                          ? "bg-black text-[#FFD700] border border-black/40"
-                          : "bg-[#facc15]/10 text-[#facc15] border border-[#facc15]/30 shadow-[0_0_15px_rgba(250,204,21,0.2)]"
-                      }`}
+                      className={`w-12 h-12 rounded-full flex items-center justify-center flex-shrink-0 shadow-md transition-transform duration-300 ${isConf
+                        ? "bg-black text-[#FFD700] border border-black/40"
+                        : "bg-[#facc15]/10 text-[#facc15] border border-[#facc15]/30 shadow-[0_0_15px_rgba(250,204,21,0.2)]"
+                        }`}
                     >
                       <Calendar className="w-6 h-6" />
                     </div>
 
                     <div>
                       <h3
-                        className={`text-lg sm:text-2xl font-black tracking-wide ${
-                          isConf
-                            ? "text-black"
-                            : "text-[#facc15] drop-shadow-[0_0_10px_rgba(250,204,21,0.4)] font-serif"
-                        }`}
+                        className={`text-lg sm:text-2xl font-black tracking-wide ${isConf
+                          ? "text-black"
+                          : "text-[#facc15] drop-shadow-[0_0_10px_rgba(250,204,21,0.4)] font-serif"
+                          }`}
                       >
                         {item.dateString}
                       </h3>
                       <p
-                        className={`text-xs sm:text-sm font-bold uppercase tracking-wider ${
-                          isConf ? "text-neutral-900 font-extrabold" : "text-gray-300"
-                        }`}
+                        className={`text-xs sm:text-sm font-bold uppercase tracking-wider ${isConf ? "text-neutral-900 font-extrabold" : "text-gray-300"
+                          }`}
                       >
                         {item.title}
                       </p>
@@ -198,21 +194,19 @@ const ImportantDates = () => {
                   <div className="w-full sm:w-auto flex justify-end">
                     {timeRemaining.isPast ? (
                       <span
-                        className={`text-xs font-bold px-3 py-1 rounded-full ${
-                          isConf
-                            ? "bg-black/20 text-black font-extrabold"
-                            : "bg-white/5 text-gray-400 border border-white/10"
-                        }`}
+                        className={`text-xs font-bold px-3 py-1 rounded-full ${isConf
+                          ? "bg-black/20 text-black font-extrabold"
+                          : "bg-white/5 text-gray-400 border border-white/10"
+                          }`}
                       >
                         Completed
                       </span>
                     ) : (
                       <span
-                        className={`text-xs font-extrabold px-3.5 py-1.5 rounded-full flex items-center gap-1.5 shadow-sm ${
-                          isConf
-                            ? "bg-black text-[#FFD700] border border-black"
-                            : "bg-[#facc15]/10 border border-[#facc15]/30 text-[#facc15] shadow-[0_0_12px_rgba(250,204,21,0.15)]"
-                        }`}
+                        className={`text-xs font-extrabold px-3.5 py-1.5 rounded-full flex items-center gap-1.5 shadow-sm ${isConf
+                          ? "bg-black text-[#FFD700] border border-black"
+                          : "bg-[#facc15]/10 border border-[#facc15]/30 text-[#facc15] shadow-[0_0_12px_rgba(250,204,21,0.15)]"
+                          }`}
                       >
                         <Clock className="w-3.5 h-3.5 text-[#facc15]" />
                         {timeRemaining.days}d {timeRemaining.hours}h left
