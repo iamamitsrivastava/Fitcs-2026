@@ -247,6 +247,14 @@ export const conferenceConfig = {
         organization: "Parul University",
         role: "CO-CONVENER",
         image: "/assets/comittiee/bela.jpg"
+      },
+      {
+        name: "Prof. Vipul Virsinghbhai Gamit",
+        title: "Assistant Professor & HOD-B.Sc.IT/IMCA, Faculty of Information Technology and Computer Science",
+        organization: "Parul University",
+        role: "CO-CONVENER",
+        image: "/assets/comittiee/vipul-gamit.jpg",
+        imagePosition: "object-center"
       }
     ],
     organizingSecretaries: [
