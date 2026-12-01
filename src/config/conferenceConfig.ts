@@ -263,6 +263,14 @@ export const conferenceConfig = {
         role: "CO-CONVENER",
         image: "/assets/Manish Kumar joshi.jpeg",
         imagePosition: "object-center"
+      },
+      {
+        name: "Dr. Ghanshyam Sureshbhai Rathod",
+        title: "HoD - Associate Professor, Faculty of Information Technology and Computer Science",
+        organization: "Parul University",
+        role: "CO-CONVENER",
+        image: "/assets/Dr.Ghanshyam Sureshbhai Rathod.jpeg",
+        imagePosition: "object-center"
       }
     ],
     organizingSecretaries: [
