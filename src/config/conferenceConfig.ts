@@ -255,6 +255,14 @@ export const conferenceConfig = {
         role: "CO-CONVENER",
         image: "/assets/comittiee/vipul-gamit.jpg",
         imagePosition: "object-center"
+      },
+      {
+        name: "Prof. Manish Kumar Joshi",
+        title: "HOD - Assistant Professor, Faculty of Information Technology and Computer Science",
+        organization: "Parul University",
+        role: "CO-CONVENER",
+        image: "/assets/Manish Kumar joshi.jpeg",
+        imagePosition: "object-center"
       }
     ],
     organizingSecretaries: [
