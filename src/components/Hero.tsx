@@ -100,6 +100,16 @@ const Hero = () => {
                       className="h-12 sm:h-14 md:h-16 lg:h-20 w-auto object-contain"
                     />
                   </div>
+
+                  <div className="bg-white rounded-xl px-3 py-2 sm:px-4 sm:py-2.5 shadow-[0_0_20px_rgba(255,255,255,0.2)] border border-white/30 flex items-center justify-center">
+                    <Image
+                      src="/assets/goa logo.jpeg"
+                      alt="Parul University Goa"
+                      width={240}
+                      height={160}
+                      className="h-12 sm:h-14 md:h-16 lg:h-20 w-auto object-contain"
+                    />
+                  </div>
                 </div>
               </div>
             </div>

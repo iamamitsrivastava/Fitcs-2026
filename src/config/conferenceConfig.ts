@@ -448,7 +448,10 @@ export const conferenceConfig = {
       { name: "Dr. Ratnesh Namdeo", organization: "Assistant Professor, Faculty of Information Technology & Computer Science" },
       { name: "Dr. Chetan Gondaliya", organization: "Assistant Professor, Faculty of Information Technology & Computer Science" },
       { name: "Dr. Mohammad Altaf Dar", organization: "Assistant Professor, Faculty of Information Technology & Computer Science" },
-      { name: "Dr. Satyendra Sharma", organization: "Assistant Professor, Faculty of Information Technology & Computer Science" }
+      { name: "Dr. Satyendra Sharma", organization: "Assistant Professor, Faculty of Information Technology & Computer Science" },
+      { name: "Dr. Shailesh Gahane", organization: "Assistant Professor, Faculty of IT & CS, Parul University Goa" },
+      { name: "Dr. Nagaraj", organization: "Assistant Professor, Faculty of IT & CS, Parul University Goa" },
+      { name: "Dr. Abhijit Gaonkar", organization: "Assistant Professor, Faculty of Engineering, Parul University Goa" }
     ],
     registrationChair: [
       { name: "Prof. Vipul Gamit", organization: "Assistant Professor, Faculty of Information Technology & Computer Science" },
@@ -459,7 +462,9 @@ export const conferenceConfig = {
       { name: "Dr. Priyanka Mazumdar", organization: "Assistant Professor, Faculty of Information Technology & Computer Science" },
       { name: "Dr. Vivek Vyas", organization: "Associate Professor, Faculty of Information Technology & Computer Science" },
       { name: "Dr. Ratnesh Namdeo", organization: "Assistant Professor, Faculty of Information Technology & Computer Science" },
-      { name: "Prof. Arun U", organization: "Assistant Professor, Faculty of Information Technology & Computer Science" }
+      { name: "Prof. Arun U", organization: "Assistant Professor, Faculty of Information Technology & Computer Science" },
+      { name: "Dr. Ashok Tejwani", organization: "Associate Professor, Faculty of Engineering, Parul University Goa" },
+      { name: "Ms. Helga Lobo", organization: "Assistant Professor, Faculty of Engineering, Parul University Goa" }
     ],
     financeChair: [
       { name: "Dr. Vivek Dave", organization: "Associate Professor, Faculty of Information Technology & Computer Science" },
