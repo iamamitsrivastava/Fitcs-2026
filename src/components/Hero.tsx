@@ -74,7 +74,7 @@ const Hero = () => {
                   </p>
                   <div className="h-[1px] w-16 bg-gradient-to-l from-transparent to-[#FFD700]/70"></div>
                 </div>
-                <div className="flex flex-wrap items-center justify-center gap-6 sm:gap-8 md:gap-10 mt-0">
+                <div className="grid grid-cols-2 items-center justify-items-center gap-x-6 gap-y-4 sm:gap-x-8 sm:gap-y-5 md:gap-x-10 md:gap-y-6 mt-2">
                   <Image
                     src="/assets/partners/universitas-teknokra-indonesia-logo.png"
                     alt="Universitas Teknokrat Indonesia"
@@ -88,7 +88,7 @@ const Hero = () => {
                     alt="Infolink University College"
                     width={240}
                     height={240}
-                    className="h-28 sm:h-32 md:h-36 lg:h-40 w-auto object-contain drop-shadow-[0_0_15px_rgba(255,215,0,0.3)] mt-2 md:mt-4"
+                    className="h-28 sm:h-32 md:h-36 lg:h-40 w-auto object-contain drop-shadow-[0_0_15px_rgba(255,215,0,0.3)]"
                   />
 
                   <div className="bg-white rounded-xl px-3 py-2 sm:px-4 sm:py-2.5 shadow-[0_0_20px_rgba(255,255,255,0.2)] border border-white/30 flex items-center justify-center">
